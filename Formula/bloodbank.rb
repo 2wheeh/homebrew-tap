@@ -1,7 +1,6 @@
 class Bloodbank < Formula
   desc "Blood-native terminal pruner for linked Git worktrees and build artifacts"
   homepage "https://github.com/2wheeh/bloodbank"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
@@ -36,7 +35,7 @@ class Bloodbank < Formula
 
     chmod 0755, binary
     bin.install binary => "bloodbank"
-    generate_completions_from_executable(bin/"bloodbank", "completions", shells: [:bash, :zsh, :fish])
+    generate_completions_from_executable(bin/"bloodbank", "completions")
   end
 
   test do
