@@ -34,6 +34,7 @@ class Bloodbank < Formula
     binary = Dir["bloodbank-*"].first
     raise "bloodbank binary not found in archive" if binary.nil?
 
+    chmod 0755, binary
     bin.install binary => "bloodbank"
     generate_completions_from_executable(bin/"bloodbank", "completions", shells: [:bash, :zsh, :fish])
   end
